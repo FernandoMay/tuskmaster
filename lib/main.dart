@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tuskmaster/constants.dart';
 import 'package:tuskmaster/homepage.dart';
 
 void main() {
@@ -12,9 +13,11 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Tusk Master',
+      title: 'TuskMaster',
       theme: ThemeData(
+        useMaterial3: true,
         primarySwatch: Colors.cyan,
+        colorScheme: ColorScheme.fromSeed(seedColor: primaryColor),
       ),
       home: const Home(),
     );

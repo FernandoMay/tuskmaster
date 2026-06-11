@@ -12,8 +12,7 @@ class Home extends StatelessWidget {
           middle: Image.asset("lib/assets/sonoro_logo2.png"),
         ),
         child: SafeArea(
-            child: Container(
-          child: SingleChildScrollView(
+            child: SingleChildScrollView(
             child: Column(
               children: [
                 Container(
@@ -40,7 +39,7 @@ class Home extends StatelessWidget {
                   padding: EdgeInsets.symmetric(horizontal: 8.0),
                   child: CupertinoTextField(
                     padding: EdgeInsets.all(12.0),
-                    onChanged: (value) => print(value),
+                    onChanged: (value) => debugPrint(value),
                     keyboardType: TextInputType.text,
                     cursorColor: primaryColor,
                     // prefix: Container(
@@ -60,6 +59,6 @@ class Home extends StatelessWidget {
               ],
             ),
           ),
-        )));
+        ));
   }
 }
